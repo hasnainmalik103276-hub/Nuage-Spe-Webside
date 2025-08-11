@@ -1,0 +1,172 @@
+@font-face {
+    font-family: inter;
+    src: url(fonts/Inter/Inter-VariableFont_opsz\,wght.ttf);
+}
+body {
+    background-color: #262A2E;
+}
+a{ text-decoration: none;}
+ul li {list-style-type: none;}
+
+.nav-bar {
+
+    background-color: #151819;
+    border-radius: 15px;
+    padding: 1%;
+    box-shadow: 0px 2px 10px #000000;
+}
+
+.nav-bar .nav-item .nav-link {
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.2em;
+    transition: all 500ms linear;
+}
+
+.anc1 {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    background-color: #FF006B;
+    padding: 0.5rem 2.5rem;
+    border-radius: 30px;
+    display: inline-block;
+    
+}
+
+.nav-bar .nav-item {
+    margin: 0 0.6rem;
+}
+
+.nav-bar .nav-item .nav-link:hover {
+    color: #FF006B;
+}
+
+.side1, .side2 {
+    background-color: #151819 !important;
+    border-radius: 10px;
+}
+.row3 h2
+{
+    color: white;
+    font-size: 2.2em;
+}
+.spa1
+{
+    color: #FF006B;
+}
+.nav-bar .navbar-toggler{background-color: #FF006B;}
+.row3 p{ color: #fff; font-size: 0.9em;}
+.row3-anc1{ padding:0.5rem 1rem; border-radius: 20px; background-color: #262A2E; color: #fff; font-family: inter;}
+.row3-anc1 i{ font-size: 0.8rem; color: #FF006B;}
+.ul-1 li a{ color: #fff; font-family: inter; font-size: 0.8em;}
+.ul-1 li{ display: inline-block; padding: 0 0.5rem;}
+.row3 h5{color: #FF006B; font-family: inter; font-size: 1.2em;} 
+.row3, .row4{ color: #fff;}
+.side2 h6{ font-family: inter; font-size: 0.7em; text-transform: capitalize;}
+.row3 a{ color: #fff;}
+.side2 a span{ color: #fff; font-size: 0.8em; font-family: inter;}
+.news-letter { background-color: #FF006B; border-radius: 10px;}
+.news-letter h4{ font-size: 1.5em; font-family: inter;}
+.news-letter input{ outline: none; border-radius: 5px; border: 0; width: 100%;} 
+.news-letter input::placeholder{ color: #acacac;}
+.news-letter button{ width: 100%; outline: none; border-radius: 5px; border: 0; color: #acacac; font-family: inter;}
+.side2 ul li {background-color: #262A2E; border-radius: 50px; width: 40px; height: 40px; text-align: center; line-height: 40px;}
+.side2 ul li{ color: #000;}
+.row4-col1 .row3-anc1, .row4-row2 .row3-anc1, .row4-row3 .row3-anc1{ font-size: 0.7em; background-color: #151819;}
+.row4-row2{ margin-top: 5rem;}
+.row4-row3 h2{ font-size: 0.8em; text-transform: uppercase; font-weight: normal;}
+.row4-row3 p{ font-size: 0.8em;}
+footer { background-color: #151819; margin-top: 10rem;}
+.footer-cir{ width: 25px; height: 25px; background-color: #fff;}
+.foot-border{border: 2px solid #fff; border-top: 0;}
+.foot-border ul li { padding: 0.5rem 0;}
+.foot-border ul li a{ color: #fff; font-weight: 400; font-size: 1em;}
+.foot-border h5{ font-size: 2em; font-weight: 600;}
+.br-top{ border-top: 1px solid #fff;}
+.br-top p{ color: #fff; font-family: inter; font-size: 0.7em;}
+.br-top p a{  border-left: 1px solid #fff; display: inline-block; color: #fff;}
+@media screen and (width: 480px){
+        .foot-border-col{ text-align: center;}
+        .row3 h5{ margin-left: 3rem;}
+}
+@media screen and (width: 360px){
+       .foot-border h5{ font-size: 1.5em;}
+       .foot-border-col{ text-align: center;}
+       .row3 h5{ margin-left: 1rem;}
+}
+@media screen and (width: 320px){
+       .foot-border h5{ font-size: 1.3em;}
+       .foot-border-col{ text-align: center;}
+}
+@media screen and (width: 640px){
+      .row3 h5{ margin-left: 4rem;}
+}
+/* slider js*/
+  .js-slider {
+      /* background-color: #000; */
+      margin: 0;
+      padding: 40px 0;
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+
+    .splide__slide {
+      padding: 10px;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+      display: flex;
+      justify-content: center;
+      align-items: end;
+    }
+
+    .splide__slide img {
+      width: 320px;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      transition: transform 0.4s ease, opacity 0.4s ease;
+      opacity: 0.4;
+      /* transform: scale(0.9); */
+    }
+
+    .splide__slide.is-active img {
+      /* transform: scale(1.1); */
+      opacity: 1;
+      height: 320px;
+    }
+
+    /* Optional: hide arrows on small screens */
+    @media (max-width: 768px) {
+      .splide__arrow {
+        display: none;
+      }
+    }
+    .splide{ max-width: 1200px; width: 100%;}
+
+    /* navbar - underline */
+    .button {
+  font: 1em Arial, sans-serif;
+  display: inline-block;
+  padding: 0.5rem 0;
+  border-radius:3px;
+  text-decoration: none;
+  color: gray;
+  
+  /* Set up the hover */
+  /* If you aren't using autoprefix, remember to prefix the gradient for other browsers */
+  background-image: linear-gradient(#FF006B, #FF006B), linear-gradient(#151819, #151819);
+  background-size: 0 5px, auto;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  transition: all .2s ease-out;
+}
+
+.button:hover {
+  /* The following line makes the underline only as wide as the text */
+  /* background-size: calc(100% - 2em) 5px, auto; */
+  background-size: 100% 3px, auto;
+}
